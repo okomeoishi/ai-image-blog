@@ -1,0 +1,6 @@
+3日目　SEED固定プロンプト
+　一回目　1girl,long hair,red jacket,gaming headset,Nice smile,looking at viewer,sitting,indoors,
+　　　　　　　　　　　　　
+追加後　　1girl,long hair,Straight hair,red jacket,gaming headset,Nice smile,looking at viewer,sitting,indoors,anime style
+
+最後　1girl,long hair,Straight hair,half-closed eyes,tank top,red jacket,gaming headset,smug,looking at viewer,siting down,indoors.masterpiece,
